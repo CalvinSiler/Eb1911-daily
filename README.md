@@ -14,9 +14,7 @@ on GitHub: a scheduled job makes the episode, and GitHub Pages hosts the feed.
    (Some computers hide folders that start with a dot. If uploading in the browser
    skips it, use "Add file → Create new file" and type `.github/workflows/daily.yml`
    as the name, then paste the contents.)
-3. **Edit the contact line** near the top of `make_episode.py`
-   (`USER_AGENT = ...`) to include your email. Wikimedia asks scripts to say who
-   they are.
+3. **Contact line:** already set to this repo's address in `make_episode.py`.
 4. **Run it once by hand:** open the **Actions** tab, choose
    "Daily 1911 Britannica episode", and press **Run workflow**. The first run takes
    a few extra minutes because it builds a list of all ~40,000 articles.

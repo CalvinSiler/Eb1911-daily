@@ -31,7 +31,7 @@ from mutagen.mp3 import MP3
 API = "https://en.wikisource.org/w/api.php"
 PREFIX = "1911 Encyclopædia Britannica/"
 # Wikimedia asks every script to say who it is. Put your own contact in here.
-USER_AGENT = "EB1911DailyPodcast/1.0 (personal podcast feed; contact: you@example.com)"
+USER_AGENT = "EB1911DailyPodcast/1.0 (personal podcast feed; https://github.com/CalvinSiler/eb1911-daily)"
 
 # Front matter and navigation pages that aren't real articles.
 SKIP = re.compile(
